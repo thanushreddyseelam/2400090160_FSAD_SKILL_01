@@ -1,0 +1,20 @@
+Project Notes - FSAD Skill Experiment 1
+========================================
+
+Student ID: 2400090160
+Name: THANUSH REDDY
+Section: S51
+
+Experiment: Git Version Control
+
+Description:
+This project demonstrates the use of Git for version control.
+We will learn how to initialize a repository, track changes,
+work with branches, and handle merge conflicts.
+
+Tools Used:
+- Git
+- GitHub
+- Java (for sample code)
+
+Date: 17-03-2026
